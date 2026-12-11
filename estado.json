@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-10T20:58:43.277Z",
+ "updated": "2026-12-11T22:03:53.962Z",
  "estado": {
   "mercadona": {
    "ok": true,
-   "products": 4457,
-   "seconds": 67,
+   "products": 4459,
+   "seconds": 79,
    "debug": null
   },
   "consum": {
    "ok": true,
-   "products": 9570,
-   "seconds": 62,
+   "products": 9567,
+   "seconds": 65,
    "debug": null
   },
   "ahorramas": {
    "ok": true,
-   "products": 2242,
-   "seconds": 249,
+   "products": 2245,
+   "seconds": 220,
    "debug": null
   },
   "lidl": {
    "ok": true,
-   "products": 287,
-   "seconds": 166,
+   "products": 401,
+   "seconds": 148,
    "debug": null
   }
  }
